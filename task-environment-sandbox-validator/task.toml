@@ -1,0 +1,31 @@
+version = "edition_2"
+name = "Task_Part1of6_envcheck"
+description = "Edition-2 environment validation: Part 1 of a six-stage pipeline."
+
+entrypoint = "solution/solve1.sh"
+
+[metadata]
+author_name = "Todd Wolf"
+author_email = "todd@example.com"
+category = "software-engineering"
+subcategories = ["tool_specific"]
+difficulty = "easy"
+codebase_size = "minimal"
+number_of_milestones = 1
+languages = ["bash", "python"]
+tags = ["validator", "structure", "pipeline"]
+expert_time_estimate_min = 1
+junior_time_estimate_min = 1
+
+[verifier]
+timeout_sec = 30
+
+[agent]
+timeout_sec = 30
+
+[environment]
+allow_internet = false
+build_timeout_sec = 30
+cpus = 1
+memory_mb = 512
+storage_mb = 512

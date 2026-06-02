@@ -1,0 +1,34 @@
+version = "2.0"
+
+name = "deep_structure_verification"
+type = "terminal-bench"
+entrypoint = "solution/solve1.sh"
+[metadata]
+author_name = "Todd Wolf"
+author_email = "tokabg@yahoo.com"
+category = "software-engineering"
+subcategories = ["tool_specific"]
+difficulty = "easy"
+codebase_size = "minimal"
+number_of_milestones = 1
+languages = ["python"]
+tags = ["structure", "validation", "linting"]
+expert_time_estimate_min = 5
+junior_time_estimate_min = 10
+
+[milestone]
+number = 1
+name = "Deep Structure Verification"
+
+[environment]
+allow_internet = false
+build_timeout_sec = 30
+cpus = 1
+memory_mb = 512
+storage_mb = 256
+
+[verifier]
+timeout_sec = 10
+
+[agent]
+timeout_sec = 10

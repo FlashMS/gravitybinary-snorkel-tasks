@@ -1,0 +1,31 @@
+version = "2.0"
+
+name = "Identify Code Format"
+type = "terminal-bench"
+entrypoint = "reference/solution.py"
+
+[metadata]
+author_name = "Todd Wolf"
+author_email = "your-email@example.com"
+category = "software-engineering"
+subcategories = ["tool_specific"]
+difficulty = "easy"
+codebase_size = "minimal"
+number_of_milestones = 1
+languages = ["python"]
+tags = ["code-detection", "classification"]
+expert_time_estimate_min = 5
+junior_time_estimate_min = 10
+
+[environment]
+allow_internet = false
+build_timeout_sec = 30
+cpus = 1
+memory_mb = 512
+storage_mb = 256
+
+[verifier]
+timeout_sec = 10
+
+[agent]
+timeout_sec = 10
